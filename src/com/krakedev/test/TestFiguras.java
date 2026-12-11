@@ -8,17 +8,9 @@ public class TestFiguras {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		Figura figura = new Figura();
-        figura.setNombre("Figura base");
-        figura.setColor("Negro");
-
-        Cuadrado cuadrado = new Cuadrado();
-        cuadrado.setNombre("Cuadrado");
-        cuadrado.setColor("Rojo");
-
-        Triangulo triangulo = new Triangulo();
-        triangulo.setNombre("Triangulo");
-        triangulo.setColor("Verde");
+		Figura figura = new Figura("Figura base", "Negro");
+        Cuadrado cuadrado = new Cuadrado("Cuadrado", "Rojo");
+        Triangulo triangulo = new Triangulo("Triangulo", "Verde");
 
         System.out.println(figura);
         System.out.println(cuadrado);
