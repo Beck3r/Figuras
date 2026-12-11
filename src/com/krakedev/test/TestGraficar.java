@@ -11,8 +11,8 @@ public class TestGraficar {
 		// TODO Auto-generated method stub
 		Graficador graficador = new Graficador();
         Figura figura = new Figura("Figura", "Blanco");
-        Cuadrado cuadrado = new Cuadrado("Cuadrado", "Rojo");
-        Rectangulo rectangulo = new Rectangulo("Rectangulo", "Azul");
+        Cuadrado cuadrado = new Cuadrado("Cuadrado", "Rojo",4);
+        Rectangulo rectangulo = new Rectangulo("Rectangulo", "Azul",6,5);
 
         graficador.graficar(figura);
         graficador.graficar(cuadrado);
