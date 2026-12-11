@@ -21,4 +21,9 @@ public class Cuadrado extends Figura {
     public int calcularPerimetro() {
         return 4 * lado;
     }
+    
+    @Override
+    public double calcularArea() {
+        return lado * lado;
+    }
 }

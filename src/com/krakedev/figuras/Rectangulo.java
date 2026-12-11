@@ -30,4 +30,9 @@ public class Rectangulo extends Figura{
     public int calcularPerimetro() {
         return 2 * base + 2 * altura;
     }
+    
+    @Override
+    public double calcularArea() {
+        return base * altura;
+    }
 }
