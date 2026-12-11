@@ -24,6 +24,10 @@ public class Figura {
     public void setColor(String color) {
         this.color = color;
     }
+    
+    public int calcularPerimetro() {
+        return 0;
+    }
 
     @Override
     public String toString() {

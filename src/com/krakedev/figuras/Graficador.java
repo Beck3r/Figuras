@@ -4,7 +4,7 @@ public class Graficador {
 	public void graficar(Figura figura) {
         System.out.println("Graficando " + figura.getNombre() + " de color " + figura.getColor());
         
-        //figura.calcularPerimetro();
+        System.out.println("Perimetro: " + figura.calcularPerimetro());
     }
 	
 	
